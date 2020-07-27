@@ -57,4 +57,5 @@ Code:
     [item addDecrator:dec]; //设置装饰
 ```
 效果如下:
+
 ![](https://github.com/simpossible/TTMenuSeq/raw/master/doc/menuseg_dec.gif)
