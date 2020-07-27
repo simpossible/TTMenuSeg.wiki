@@ -4,6 +4,8 @@
 
 滑动渐变标题是目前UI经常使用的，TTMenuSeg 封装了进度逻辑，并可根据进度进行自定义渐变
 
+！！目前title滚动正在开发中，所以不适用与总长度超过seg大小的场景使用。
+
 ##### TTMenuSeg的基础使用
 ![](https://github.com/simpossible/TTMenuSeq/raw/master/doc/gif_menu.gif)
 
