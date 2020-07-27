@@ -32,9 +32,26 @@ Code:
     [self.view addSubview:self.segs];
 ```
 
-3. 设置滚动的偏移量 偏移量 与 item的 outWidth 是同一个高度
+3. 设置滚动的偏移量 偏移量与item的 outWidth 是相同的概念
 ```
 - (void)scrollViewDidScroll:(UIScrollView *)scrollView {
     [self.segs setOutOff:scrollView.contentOffset.x]; 
 }
+```
+
+#### 拓展功能
+1. 装饰，很多时候我们需要在标题下方或者其他地方添加一个小数字等
+```
+    TTMenuSegLabelDecrator *dec = [[TTMenuSegLabelDecrator alloc] init]; //创建一个装饰
+    dec.postion = CGPointMake(1, 0.5); //设置装饰的位置 X = title.height * x  Y= title.width * y 这里是相对与title宽高布局
+    dec.fontName = @"PingFangSC-Regular";    //装饰的字体
+    dec.selectFontSize = 12; //同上
+    dec.defaultFontSize = 10; //同上
+    dec.content = @"哇"; //内容
+
+    self.segs = [[TTMenuSeg alloc] initWithItems:@[item,item1,item2,item3]]; //创建好menuseg
+    self.segs.frame = CGRectMake(0,146, self.view.bounds.size.width, 64); 
+    [self.view addSubview:self.segs];
+    [item addDecrator:dec]; //设置装饰
+
 ```
