@@ -55,5 +55,6 @@ Code:
     self.segs.frame = CGRectMake(0,146, self.view.bounds.size.width, 64); 
     [self.view addSubview:self.segs];
     [item addDecrator:dec]; //设置装饰
-
 ```
+效果如下:
+![](https://github.com/simpossible/TTMenuSeq/raw/master/doc/menuseg_dec.gif)
