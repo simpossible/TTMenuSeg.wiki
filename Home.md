@@ -23,6 +23,8 @@ Code:
     item.title = @"推荐"; // 标题
     item.outWidth = 300; // 这个 item 所对应的外部滚动区域的大小 - scrollview 的content page
     item.inset = UIEdgeInsetsMake(0, 6, 0, 6); //标题的左右间距 上下没有实现
+    [item setSelectedColor:0.12 g:0.12 b:0.13 a:1]; //选中颜色 可选 左边默认值
+    [item setDefaultColor:0.6 g:0.64 b:0.7 a:1]; //默认颜色 可选 左边为默认值 
 
 ```
 2. 将item 组装为数组创建menuseg
