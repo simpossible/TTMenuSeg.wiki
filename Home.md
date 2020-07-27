@@ -1,6 +1,7 @@
 # TTMenuSeg
 
 代码地址:[src](https://github.com/simpossible/TTMenuSeq)
+
 滑动渐变标题是目前UI经常使用的，TTMenuSeg 封装了进度逻辑，并可根据进度进行自定义渐变
 
 ##### TTMenuSeg的基础使用
