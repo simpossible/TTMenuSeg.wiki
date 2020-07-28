@@ -7,14 +7,15 @@
 #### TTMenuSeg的基础使用
 ![](https://github.com/simpossible/TTMenuSeq/raw/master/doc/gif_menu.gif)
 
+#### CocoaPods 导入
+`pod 'TTMenuSeg','0.0.1'`
+
 ##### Code:
 ```
     self.segs = [TTMenuSeg ttDefaultSegWithStrings:@[@"推荐",@"热门",@"最新"]];
     self.segs.frame = CGRectMake(0,0, self.view.bounds.size.width, 64);
     [self.view addSubview:self.segs];
 ```
-##### CocoaPods 导入
-`pod 'TTMenuSeg','0.0.1'`
 
 #### 如何自定义menu
 
