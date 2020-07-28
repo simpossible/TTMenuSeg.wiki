@@ -13,6 +13,9 @@ Code:
     self.segs.frame = CGRectMake(0,0, self.view.bounds.size.width, 64);
     [self.view addSubview:self.segs];
 ```
+##### CocoaPods 导入
+`  pod 'TTMenuSeg','0.0.1'`
+
 
 #### 如何自定义menu
 
