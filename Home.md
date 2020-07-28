@@ -62,6 +62,8 @@ Code:
 
 ![](https://github.com/simpossible/TTMenuSeq/raw/master/doc/menuseg_dec.gif)
 
+
+#release 0.0.1 更新
 支持长于头部的多个title场景滚动
 
 ![](https://github.com/simpossible/TTMenuSeg/blob/master/doc/menguseg_scroll.gif)
